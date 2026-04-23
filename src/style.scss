@@ -1,0 +1,35 @@
+@use './assets/styles/normalize.scss';
+@use './assets/styles/fonts.scss';
+@use './assets/styles/variables.scss';
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+h1 {
+  font-size: 48px;
+  line-height: 48px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+h2 {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+h3 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+p {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  color: var(--text-primary);
+}
