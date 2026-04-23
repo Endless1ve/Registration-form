@@ -1,6 +1,6 @@
 body {
     --bg-primary: #FFFFFF;
-    
+
     --text-primary: #0F172A;
     --text-secondary: #94A3B8;
     --text-secondary-high: #64748B;
@@ -10,5 +10,10 @@ body {
     --main-gray-primal: #CBD5E1;
     --main-gray-disabled: #f1f5f9;
     --main-dark-primal: #0f172a;
-    --main-white-hover: #1e293b;
+    --main-dark-hover: #1e293b;
+    --main-dark-disabled: #cbd5e1;
+
+    --line: #0f172a;
+    --line-hover: #475569;
+    --line-disabled: #cbd5e1;
 }

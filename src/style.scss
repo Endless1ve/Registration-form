@@ -1,6 +1,7 @@
 @use './assets/styles/normalize.scss';
 @use './assets/styles/fonts.scss';
 @use './assets/styles/variables.scss';
+@use './components/index.scss';
 
 body {
   font-family: 'Roboto', Arial, sans-serif;
