@@ -34,5 +34,5 @@ jobs:
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@v4  # ✅ Проверенный action для деплоя
         with:
-          folder: build        # 👈 Укажите название папки, где лежит ваш собранный сайт
+          folder: dist        # 👈 Укажите название папки, где лежит ваш собранный сайт
           branch: gh-pages     # 👈 Ветка, куда будет выложен сайт
